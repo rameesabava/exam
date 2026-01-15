@@ -1,0 +1,14 @@
+#contact{
+    position: fixed;
+   bottom: 0;
+   width: 100%;
+    background-color: beige;
+    text-align: center;
+}
+
+.links:active{
+    font-weight: 900;
+}
+.links:hover{
+    background-color: green;
+}
